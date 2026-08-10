@@ -183,9 +183,9 @@ export default function GooseSurveyPreview() {
   const scaleQuestions = [
     {
       key: "officeComfort",
-      title: "Насколько тебе комфортно работать в офисе Москва Спортивная?",
-      min: "Совсем не комфортно",
-      max: "Очень комфортно",
+      title: "Понравился ли тебе новый формат встречи?",
+      min: "Совсем не понравился",
+      max: "Очень понравился",
     },
     {
       key: "impact",
@@ -196,9 +196,9 @@ export default function GooseSurveyPreview() {
     },
     {
       key: "feedback",
-      title: "Хватает ли тебе обратной связи от коллег?",
-      min: "Совсем не хватает",
-      max: "Полностью хватает",
+      title: "Получил ли ты ответы на волнующие тебя вопросы?",
+      min: "Совсем не получил",
+      max: "Полностью получил",
     },
     {
       key: "manager",
